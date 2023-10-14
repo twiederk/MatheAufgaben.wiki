@@ -6,4 +6,6 @@
 * Es kann zwischen großen und kleinen 1x1 ausgewählt werden
 * Ein Lob wird ausgegeben, für eine richtige Lösung
 * Bei drei richtigen Lösungen hintereinander wir eine neue Stufe erreicht
+* Banner beim Programmstart anzeigen
+* Programmversion beim Programmstart anzeigen
 
