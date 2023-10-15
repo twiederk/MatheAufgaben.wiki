@@ -1,13 +1,9 @@
 * checked code with IntelliJ code inspection
 * number of @Suppress: 0
 * all code committed to VCS
-* all tests green (abr-core, abr-shell-ui)
-* number of tests
-  * abr-core: 119
-  * abr-shell-ui: 46
-* check test coverage
-  * abr-core: Class: 100% | Method: 97% | Line: 99% | Branch: 86% (package: core)
-  * abr-shell-ui: Class: 96% | Method: 87% | Line: 90% | Branch: 59% (package: shellui)
+* all tests green
+  * number of tests: 2
+  * coverage: Class: 57% | Method: 46% | Line: 35% | Branch: 0%
 * squashed to one commit
 * merged into master branch
 * deleted feature branch
