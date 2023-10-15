@@ -1,3 +1,6 @@
+* Multiplikationsaufgaben hinzufügen
+* Divisionsaufgaben hinzufügen
+* Vorteilhaftes Rechnern als Lösungsweg anzeigen
 * Das Programm endet wenn eine festgelegt Anzahl von Aufgaben richtig gelöst wurde
 * Die Zeit die pro Aufgabe benötigt wird, wird gestoppt
 * Die Gesamtdauer für die Lerneinheit wird gestoppt
