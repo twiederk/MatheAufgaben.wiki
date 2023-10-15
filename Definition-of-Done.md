@@ -5,7 +5,7 @@
   * number of tests: 2
   * coverage: Class: 57% | Method: 46% | Line: 35% | Branch: 0%
 * squashed to one commit
-* merged into master branch
+* merged into main branch
 * deleted feature branch
 * released version from master branch
   * remove -SNAPSHOT from version in pom.xml (adventurebook-resolver, abr-core, abr-shell-ui)
