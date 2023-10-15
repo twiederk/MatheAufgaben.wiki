@@ -8,8 +8,7 @@
 * merged into main branch
 * deleted feature branch
 * released version from master branch
-  * remove -SNAPSHOT from version in pom.xml (adventurebook-resolver, abr-core, abr-shell-ui)
-  * remove -SNAPSHOT from abr-core dependency in pom.xml (abr-shell-ui)
+  * remove -SNAPSHOT from version in pom.xml
 * pushed to GitHub
 * turned requirements into features of version
 * install new version
