@@ -3,7 +3,7 @@
 * Die Gesamtdauer für die Lerneinheit wird gestoppt
 * Es wird eine Statistik mit falschen und richtigen Lösungen am Ende ausgegeben
 * Programmversion beim Programmstart anzeigen
-* Random.nextInt(0) => Fehler
 * Ein Lob wird ausgegeben, für eine richtige Lösung
-
-
+* Spielstand speichern
+* Fehler: Random.nextInt(0)
+* Fehler: Es wird weiterhin ein Glückwunsch angezeigt, obwohl der Titel Professor schon erreicht wurde
