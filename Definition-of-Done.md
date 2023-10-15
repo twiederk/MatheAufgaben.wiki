@@ -12,3 +12,5 @@
 * pushed to GitHub
 * turned requirements into features of version
 * install new version
+  * run maven goal package
+  * copy fat jar to program directory
