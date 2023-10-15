@@ -2,8 +2,8 @@
 * number of @Suppress: 1
 * all code committed to VCS
 * all tests green
-  * number of tests: 2
-  * coverage: Class: 57% | Method: 46% | Line: 35% | Branch: 0%
+  * number of tests: 5
+  * coverage: Class: 57% | Method: 52% | Line: 63% | Branch: 7%
 * squashed to one commit
 * merged into main branch
 * deleted feature branch
