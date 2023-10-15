@@ -1,5 +1,5 @@
 * checked code with IntelliJ code inspection
-* number of @Suppress: 0
+* number of @Suppress: 1
 * all code committed to VCS
 * all tests green
   * number of tests: 2
