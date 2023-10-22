@@ -4,8 +4,6 @@
 ## Technisch
 
 # To-Dos
-* DoD
-* Release
 
 # Ideen
 
