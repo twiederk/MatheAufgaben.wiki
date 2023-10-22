@@ -1,10 +1,10 @@
-# Anforderungen
-## Geschäftlich
+# Requirements
+## Business
 
-## Technisch
+## Technical
 
 # To-Dos
 
-# Ideen
+# Ideas
 
-# Wissensaufbau
+# Know-How
