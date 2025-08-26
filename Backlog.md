@@ -1,3 +1,11 @@
+* Farbe in der Ausgabe verwenden. Das Wort RICHTIG in grün anzeigen. Das Wort FALSCH in rot anzeigen, usw.
+* Endgegner Aufgabe verwenden
+* Fortschrittsanzeige einbinden
+* Die Anzahl der Aufgaben in einer Zeit wird gezählt, praktisch ein Wettrennen gegen die Zeit mit Countdown
+* Fehlerhafte Eingaben abfangen
+  * Es wird ein Leerzeichen nach der Zahl eingegeben
+  * Es wird keine Eingabe gemacht, sprich es wird direkt ENTER gedrückt
+* Einlesen einer Datei mit Aufgaben
 * Multiplikationsaufgaben hinzufügen
 * Divisionsaufgaben hinzufügen
 * Vorteilhaftes Rechnern als Lösungsweg anzeigen
