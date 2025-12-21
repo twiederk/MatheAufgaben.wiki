@@ -3,7 +3,7 @@
 * all code committed to VCS
 * all tests green
   * number of tests: 6
-  * coverage: Class: 62% | Method: 57% | Line: 66% | Branch: 8%
+  * coverage: Class: 62% | Method: 54% | Line: 69% | Branch: 8%
 * squashed to one commit
 * merged into main branch
 * deleted feature branch
